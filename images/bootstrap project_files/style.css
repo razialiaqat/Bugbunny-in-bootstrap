@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+  }
+
+  body{
+    font-family:'Montrserrat', Sans-serif;
+
+
+  }
+
+  /*TYpography css start*/
+  h1 {
+    font-size: 50px;
+    line-height: 50px;
+    color: black;
+    font-weight: 800;
+  }
+
+  h2 {
+    font-size: 30px;
+    line-height: 40px;
+    color: black;
+  }
+
+  h3 {
+    font-size: 20px;
+    line-height: 30px;
+    color: #05090f;
+  }
+
+  h4 {
+    font-size: 10px;
+    color: rgb(50, 50, 247);
+  }
+
+  
+
+  /*TYpography css end*/
+  /* Navbar css start*/
+
+  .navbar {
+    background-color: #DDF2FD;
+   
+  }
+
+  .navbar-brand{
+    font-size: 30px;
+    font-weight: 700;
+    margin-left: 100px;
+  }
+  
+
+  .nav-link{
+
+    font-size: 15px;
+    padding: 0px 25px !important;
+  }
+
+  .fa-bars{
+    color: black;
+
+  }
+
+  .navbar-toggler:focus{
+    box-shadow: none;
+  }
+
+  /*Navbar css end*/
+  /*banner- header*/
+  .header-banner {
+    background-color: #DDF2FD;
+  }
+
+  .header-banner-text h1{
+    font-size: 3vw;
+    line-height: calc(3vw+10px);
+    
+  }
+
+  .header-banner-image {
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  @media(max-width:991px) {
+    .header-banner-text h1 {
+      text-align: center;
+    }
+
+    .header-banner-text p {
+      text-align: center;
+    }
+
+    .row {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+
+    .header-banner-image {
+      margin-bottom: 1rem;
+    }
+  }
+
+  /*cardsection*/
+  .card-title{
+    font-weight: bold;
+  }
+  
+  @media(min-width:200px) and (min-width:767px) {
+    .container {
+      width: 100%;
+      flex-direction: column;
+      
+
+
+    }
+    /*Content-banner*/
+    .banner-content{
+        background-color: #DDF2FD;
+        
+
+      }
+    .content-banner-image {
+        width: 230px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+  }
+      
+  @media(max-width:991px){
+    .banner-content{
+      background-color: #DDF2FD;
+      
+
+    }
+    
+     .content-banner-image{
+          width: 230px;
+       
+      }
+    }
+    
+    
+    .footer{
+      
+      margin-left: 50px;
+      font-weight: bold;
+    }
+    .fa-facebook{
+      float: left;
+      padding: 5px;
+    }
+    @media(max-width:991px){
+      .row{
+        display: flex;
+      flex-direction: column-reverse;
+      }
+    }

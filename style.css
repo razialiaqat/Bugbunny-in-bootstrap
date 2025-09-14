@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+  }
+
+  body{
+    font-family:'Montrserrat', Sans-serif;
+
+
+  }
+
+  /*TYpography css start*/
+  h1 {
+    font-size: 50px;
+    line-height: 50px;
+    color: black;
+    font-weight: 800;
+  }
+
+  h2 {
+    font-size: 30px;
+    line-height: 40px;
+    color:white;
+  }
+
+  h3 {
+    font-size: 20px;
+    line-height: 30px;
+    color: #05090f;
+  }
+
+  h4 {
+    font-size: 10px;
+    color:white;
+  }
+  
+  
+
+  /*TYpography css end*/
+  /* Navbar css start*/
+
+  .navbar {
+    background-color: #DDF2FD;
+   
+  }
+
+  .navbar-brand{
+    font-size: 30px;
+    font-weight: 700;
+    margin-left: 100px;
+  }
+   .nav-link{
+
+    font-size: 15px;
+    padding: 0px 25px !important;
+  }
+ .fa-bars{
+    color: black;
+  }
+  .navbar-toggler:focus{
+    box-shadow: none;
+  }
+
+  /*Navbar css end*/
+  /*banner- header*/
+  .header-banner {
+    background-color: #DDF2FD;
+  }
+
+  .header-banner-text h1{
+    font-size: 3vw;
+    line-height: calc(3vw+10px);
+    
+  }
+
+  .header-banner-image {
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  @media(max-width:991px) {
+    .header-banner-text h1 {
+      text-align: center;
+    }
+
+    .header-banner-text p {
+      text-align: center;
+    }
+
+    .row {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header-banner-image {
+      margin-bottom: 1rem;
+    }
+  }
+  @media(max-width:991px){
+    .row{
+      display: flex;
+      flex-direction: column;
+
+    }
+  }
+
+  /*cardsection*/
+  .card-title{
+    font-weight: bold;
+  }
+  
+  @media(min-width:1000px) and (min-width:767px) {
+    .container {
+      width: 100%;
+      flex-direction: column;
+      
+
+
+    }
+    /*Content-banner*/
+    .banner-content{
+        background-color: #DDF2FD;
+        
+
+      }
+    .content-banner-image {
+        width: 230px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+  }
+        
+    
+      }
+  
+      
+  @media(max-width:991px){
+    .banner-content{
+      background-color: #DDF2FD;
+      
+
+    }
+    
+     .content-banner-image{
+          width: 230px;
+       
+      }
+      .align-items-center{
+        display: flex;
+        flex-direction: column;
+    }
+    }
+
+    /*Testimonial-card*/
+    .testimoninal-card{
+      border: 1px solid #388df3;
+      border-radius: 4px;
+      padding: 10px;
+      position: relative;
+      margin: 20px 0px;
+      margin-left: 5PX;
+    }
+    .left-quote , .right-quote{
+      font-size: 40px;
+      color:  #388df3;
+      padding: 20px 40px;
+      position: absolute;
+      font-size: 45px;
+      color: #388df3;
+    }
+    .left-quote{
+      font-size: 45px;
+      color:  #388df3;
+      
+    }
+    .left-quote{
+      left: 0px;
+      top: 0px;
+    }
+    .right-quote{
+      right: 0px;
+      top:250px;
+    }
+    
+    
+    .testimoninal-content{
+      margin: 50px 20px;
+    }
+    .testimoninal-card p{
+      text-align: left;
+
+    }
+    .star{
+      margin-bottom: 20px;
+      color: #f79400;
+    
+    }
+    .bunny{
+      width: 40px;
+      height: 40px;
+     }
+     @media(max-width:991px){
+      .bunny{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+     }
+    }
+
+     
+     
+    
+    /*footer*/
+    .footer{
+       margin-left: 10px;
+      font-weight: bold;
+    }
+    .fa-facebook{
+      float: left;
+      padding: 5px;
+    }
+    .fa-twitter{
+      float: left;
+      padding: 5px;
+    }
+    .fa-square-instagram{
+      float: left;
+      padding: 5px;
+    }
+    
+    @media(max-width:991px){
+      .footer{
+      
+        display: flex;
+        flex-direction: column;
+      }
+    
+
+    }
